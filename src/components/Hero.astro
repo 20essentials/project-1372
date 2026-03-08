@@ -25,6 +25,7 @@
   import * as dat from 'dat.gui';
   import { baseUrl } from '@/utils/functions';
   const TEXTURE_URL = baseUrl('/assets/texture-webgl.png');
+  let guiVisible = true;
 
   const canvas = document.getElementsByTagName('canvas')[0];
   resizeCanvas();
@@ -238,6 +239,7 @@
     captureFolder.addColor(config, 'BACK_COLOR').name('background color');
     captureFolder.add(config, 'TRANSPARENT').name('transparent');
     captureFolder.add({ fun: captureScreenshot }, 'fun').name('take screenshot');
+    gui.domElement.style.display = guiVisible ? 'block' : 'none';
 
     if (isMobile()) gui.close();
   }

@@ -8,9 +8,9 @@ export default defineConfig({
   },
 
   //Localhost
-  site: 'http://localhost:4321/'
+  // site: 'http://localhost:4321/'
 
   //Deploy normal project
-  // base: '/project-1020/',
-  // site: 'https://20essentials.github.io/project-1020/',
+  base: '/project-1372/',
+  site: 'https://20essentials.github.io/project-1372/',
 });
